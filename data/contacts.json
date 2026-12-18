@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2abe2a96-88a5-4175-87e2-d83d4c2fc0da",
+    "name": "Aigerim Nurlanovna",
+    "email": "aigerim.n@mail.kz",
+    "phone": "+7 701 123 4567",
+    "group": "family",
+    "createdAt": "2026-12-18T09:00:00.000Z",
+    "updatedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "2c38b20f-eb7a-4a9e-b445-2213834696ef",
+    "name": "Daniyar Seitkali",
+    "email": "daniyar.s@gmail.com",
+    "phone": "+7 705 234 5678",
+    "group": "friends",
+    "createdAt": "2026-12-18T09:05:00.000Z",
+    "updatedAt": "2026-12-18T09:05:00.000Z"
+  },
+  {
+    "id": "a628b14e-defd-4828-a957-8f6bc24c4ab7",
+    "name": "Madina Zhaksylykova",
+    "email": "m.zhaksylykova@company.kz",
+    "phone": "+7 777 345 6789",
+    "group": "work",
+    "createdAt": "2026-12-18T09:10:00.000Z",
+    "updatedAt": "2026-12-18T09:10:00.000Z"
+  },
+  {
+    "id": "f7d90471-58cd-4fb4-9585-17b7746c8919",
+    "name": "Timur Bekov",
+    "email": "timur.bekov@company.kz",
+    "group": "work",
+    "createdAt": "2026-12-18T09:15:00.000Z",
+    "updatedAt": "2026-12-18T09:15:00.000Z"
+  },
+  {
+    "id": "82fd1a72-9c0d-4f23-a06e-d02d404d085e",
+    "name": "Aruzhan Kassymova",
+    "email": "aruzhan.k@yandex.kz",
+    "phone": "+7 702 456 7890",
+    "group": "friends",
+    "createdAt": "2026-12-18T09:20:00.000Z",
+    "updatedAt": "2026-12-18T09:20:00.000Z"
+  }
+]
